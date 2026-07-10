@@ -6,8 +6,8 @@
 
 <div align="center">
 
-<!-- PHOTO: Replace the URL below after uploading your photo to your GitHub repo -->
-<!-- <img src="https://raw.githubusercontent.com/ShivaniH23/ShivaniH23/main/assets/profile.png" width="130" style="border-radius:50%;border:3px solid #10b981;" /> -->
+<!-- PHOTO: Profile picture uploaded in repository -->
+<img src="https://raw.githubusercontent.com/ShivaniH23/ShivaniH23/main/profile.jpg" width="130" height="130" style="border-radius:50%;object-fit:cover;border:3px solid #10b981;" />
 
 <br/>
 
