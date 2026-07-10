@@ -6,8 +6,8 @@
 
 <div align="center">
 
-<!-- PHOTO: Profile picture uploaded in repository -->
-<img src="https://raw.githubusercontent.com/ShivaniH23/ShivaniH23/main/profile.jpg" width="130" height="130" style="border-radius:50%;object-fit:cover;border:3px solid #10b981;" />
+<!-- PHOTO: Circular profile picture with transparent background -->
+<img src="https://raw.githubusercontent.com/ShivaniH23/ShivaniH23/main/profile.png" width="130" height="130" />
 
 <br/>
 
