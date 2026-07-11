@@ -7,12 +7,12 @@
 <div align="center">
 
 <!-- PHOTO: Circular profile picture with transparent background -->
-<img src="https://raw.githubusercontent.com/ShivaniH23/ShivaniH23/main/profile.png" width="130" height="130" />
+<img src="https://raw.githubusercontent.com/ShivaniH23/ShivaniH23/main/profile.png" width="220" height="220" />
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=🚀+Java+Full+Stack+Developer;⚡+Spring+Boot+%2B+React+%2B+AI+Integration;🤖+Anthropic+%26+IBM+AI+Certified;🌐+Building+Production-Grade+Applications;💡+AI-Assisted+Engineering+is+my+Superpower" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=🚀+Java+Full+Stack+Developer%3B⚡+Spring+Boot+%2B+React+%2B+AI+Integration%3B🤖+Anthropic+%26+IBM+AI+Certified%3B🌐+Building+Production-Grade+Applications%3B💡+AI-Assisted+Engineering+is+my+Superpower" alt="Typing SVG" />
 </a>
 
 <br/><br/>
