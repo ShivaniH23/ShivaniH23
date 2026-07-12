@@ -11,9 +11,8 @@
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=🚀+Java+Full+Stack+Developer%3B⚡+Spring+Boot+%2B+React+%2B+AI+Integration%3B🤖+Anthropic+%26+IBM+AI+Certified%3B🌐+Building+Production-Grade+Applications%3B💡+AI-Assisted+Engineering+is+my+Superpower" alt="Typing SVG" />
-</a>
+<h3>🚀 Java Full Stack Developer & AI-Assisted Engineer</h3>
+<p>⚡ Spring Boot + React + AI Integration | 🎓 BSc Computer Science | 🤖 Anthropic & IBM Certified</p>
 
 <br/><br/>
 
